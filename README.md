@@ -22,7 +22,7 @@ The project includes:
 📦openai-enhanced-qa-chatbot/
 ├── new_app.py              # Main Streamlit chatbot app
 ├── requirements.txt        # Python dependencies
-├── .env (local only)       # Environment variables (not included in repo)
+├── .env (local only)       # Environment variables
 ├── README.md               # Project documentation
 ```
 
